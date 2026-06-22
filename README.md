@@ -12,6 +12,7 @@ This repository showcases my performance and problem-solving skills from a recen
 - **Final Score:** **15 / 20** 🎉
 
 ---
+![IndiaBIX Test Result](./aptitude_test.png)
 
 ## 📈 Core Skills Demonstrated
 - **Pattern Recognition:** Quick identification of mathematical, verbal, and logical progression lines.
